@@ -28,7 +28,7 @@
   }
   .sun {
     position: absolute; top: 6%; left: 50%; transform: translateX(-50%);
-    width: 80px; height: 80px; border-radius: 50%;
+    width: 50px; height: 50px; border-radius: 50%;
     background: radial-gradient(circle,rgba(255,255,220,.95) 0%,rgba(255,240,180,.7) 40%,rgba(255,220,100,0) 70%);
     box-shadow: 0 0 80px 40px rgba(255,240,180,.25),0 0 200px 100px rgba(200,230,255,.15);
     animation: sunP 6s ease-in-out infinite;
@@ -48,22 +48,22 @@
   .c3::after{width:50px;height:40px;top:-15px;left:60px;}
   @keyframes cDrift{from{left:-400px;}to{left:110vw;}}
 
-  .mtn-back { position:absolute; bottom:30%; left:0; right:0; height:300px; }
+  .mtn-back { position:absolute; bottom:22%; left:0; right:0; height:200px; }
   .mtn-back svg { width:100%; height:100%; }
-  .mtn-front { position:absolute; bottom:25%; left:0; right:0; height:260px; }
+  .mtn-front { position:absolute; bottom:18%; left:0; right:0; height:180px; }
   .mtn-front svg { width:100%; height:100%; }
 
-  .trees { position:absolute; bottom:25%; left:0; right:0; height:140px; }
+  .trees { position:absolute; bottom:18%; left:0; right:0; height:90px; }
   .trees svg { width:100%; height:100%; }
 
   .mist {
-    position:absolute; bottom:26%; left:-10%; width:120%; height:60px;
+    position:absolute; bottom:19%; left:-10%; width:120%; height:40px;
     background:linear-gradient(180deg,transparent,rgba(200,235,250,.35),transparent);
     filter:blur(15px); animation:mF 8s ease-in-out infinite;
   }
   @keyframes mF{0%,100%{transform:translateX(0) scaleY(1);opacity:.5;}50%{transform:translateX(2%) scaleY(1.2);opacity:.8;}}
 
-  .lake { position:absolute; bottom:0; left:0; right:0; height:28%; overflow:hidden; }
+  .lake { position:absolute; bottom:0; left:0; right:0; height:20%; overflow:hidden; }
   .lake-base {
     position:absolute; inset:0;
     background:linear-gradient(180deg,rgba(120,200,230,.85) 0%,rgba(60,150,200,.9) 30%,rgba(20,80,130,.95) 70%,rgba(10,40,90,1) 100%);
